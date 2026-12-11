@@ -1,0 +1,9 @@
+[package]
+name = "r5-ccsds"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.0"
+description = "Bounded CCSDS AOS / M_PDU / Space Packet downlink decoder for a synthetic profile"
+publish = false
+
+[dependencies]
